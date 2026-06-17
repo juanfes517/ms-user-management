@@ -1,3 +1,7 @@
 spring:
   application:
-    name: ms-user-managenemt
+    name: ms-user-management
+  mongodb:
+    uri: ${MONGODB_URI}
+server:
+  port: 8081
